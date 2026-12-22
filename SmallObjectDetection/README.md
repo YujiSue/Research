@@ -32,7 +32,6 @@ ex. nematode eggs on a dish
 * #### Overlay on the test image
 ![](./img/count.png)
 
-## Usage
-
 # Citation
-Not yet published.
+Proceeding of Institute for Comprehensive Medical Sciences, Tokyo Women's Medical University
+https://soken.twmu.ac.jp/file/1559 (Japanese)
