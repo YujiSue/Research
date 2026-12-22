@@ -20,10 +20,5 @@ By setting the threshold, the plugin indicates whether the animal(s) in each ROI
   
 ![](./img/activity_check.png)
 
-## Usage
-
-
-
-
 ## Citation
 Not yet published.
